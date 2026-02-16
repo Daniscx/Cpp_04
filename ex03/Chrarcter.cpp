@@ -6,7 +6,7 @@
 /*   By: dmaestro <dmaestro@student.42madrid.con    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/09 15:14:03 by dmaestro          #+#    #+#             */
-/*   Updated: 2026/02/10 19:58:15 by dmaestro         ###   ########.fr       */
+/*   Updated: 2026/02/16 17:11:57 by dmaestro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,7 +77,7 @@ void Character::equip(AMateria *m)
         return ; 
     }
     this->Materials[i] = m;
-    std::cout << m->getType() << "Material has been equiped int the indx " << i << " of " << this->name << std::endl;
+    std::cout << m->getType() << " material has been equiped int the indx " << i << " of " << this->name << std::endl;
         
 }
 void Character::use (int idx, ICharacter& target)

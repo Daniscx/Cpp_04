@@ -6,7 +6,7 @@
 /*   By: dmaestro <dmaestro@student.42madrid.con    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/04 19:58:18 by dmaestro          #+#    #+#             */
-/*   Updated: 2026/02/10 19:51:59 by dmaestro         ###   ########.fr       */
+/*   Updated: 2026/02/16 17:04:33 by dmaestro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,6 +42,7 @@ class Ice: public AMateria
         Ice(std::string type);
         std::string    getType() const;
         Ice(const Ice& other);
+    AMateria    *operator=(const AMateria& other);
         AMateria *clone() const;
 };
 class Cure: public AMateria
@@ -51,6 +52,7 @@ class Cure: public AMateria
     ~Cure();
     Cure(const std::string& type);
     Cure(const AMateria& other);
+    AMateria *operator=(const AMateria& other);
     AMateria *clone() const;
 };
 

@@ -6,7 +6,7 @@
 /*   By: dmaestro <dmaestro@student.42madrid.con    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/04 20:01:52 by dmaestro          #+#    #+#             */
-/*   Updated: 2026/02/10 20:01:31 by dmaestro         ###   ########.fr       */
+/*   Updated: 2026/02/16 17:09:06 by dmaestro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,7 +57,10 @@ AMateria *Ice::clone() const
     result = new Ice(*this);
     return(result);
 }
-
+AMateria *Ice::operator=(AMateria const & other)
+{
+    return(other.clone());
+}
 Cure::Cure() : AMateria()
 {
     std::cout << "Default cure constructor called" << std::endl;
@@ -67,6 +70,10 @@ Cure::Cure(const AMateria& other) : AMateria()
 {
     std::cout << "copy cure constructor called" << std::endl;
     this->type = other.getType();
+}
+AMateria *Cure::operator=(AMateria const & other)
+{
+    return(other.clone());
 }
 Cure::~Cure()
 {
